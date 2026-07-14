@@ -1,0 +1,8 @@
+{
+  "name": "Dosha Coach - Ayurvedic Wellness Companion",
+  "description": "A comprehensive Ayurvedic lifestyle platform featuring personalized constitution analysis, symptom tracking, daily routine management, and AI-powered meal analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
